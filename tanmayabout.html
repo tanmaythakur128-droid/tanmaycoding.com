@@ -1,0 +1,605 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | CodeLearn</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #f5f7ff;
+            color: #222;
+            line-height: 1.6;
+        }
+
+        /* Navbar */
+        header {
+            background: #10152f;
+            color: white;
+            padding: 18px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .logo {
+            font-size: 27px;
+            font-weight: bold;
+            color: #6c63ff;
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: white;
+            transition: 0.3s;
+        }
+
+        nav a:hover,
+        nav a.active {
+            color: #8c85ff;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 380px;
+            padding: 80px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 40px;
+            background: linear-gradient(135deg, #10152f, #29265f);
+            color: white;
+        }
+
+        .hero-content {
+            max-width: 650px;
+        }
+
+        .hero h1 {
+            font-size: clamp(36px, 5vw, 55px);
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: #827aff;
+        }
+
+        .hero p {
+            color: #d5d8ed;
+            font-size: 17px;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            background: #6c63ff;
+            color: white;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #5148df;
+            transform: translateY(-3px);
+        }
+
+        .code-box {
+            min-width: 260px;
+            padding: 28px;
+            background: #1b2143;
+            border: 1px solid #454b79;
+            border-radius: 15px;
+            box-shadow: 0 15px 40px #080b2060;
+            font-family: Consolas, monospace;
+            color: #a9f3c5;
+        }
+
+        .code-box .comment {
+            color: #a2a8c7;
+        }
+
+        /* Common Section */
+        section {
+            padding: 70px 8%;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 34px;
+            margin-bottom: 15px;
+            color: #151936;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            max-width: 650px;
+            margin: 0 auto 40px;
+            color: #666b80;
+        }
+
+        /* About Section */
+        .about-content {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 40px;
+            align-items: center;
+        }
+
+        .about-text h2 {
+            font-size: 30px;
+            margin-bottom: 18px;
+            color: #20254b;
+        }
+
+        .about-text p {
+            margin-bottom: 15px;
+            color: #606579;
+        }
+
+        .about-visual {
+            min-height: 270px;
+            background: linear-gradient(135deg, #dcd9ff, #a8c9ff);
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 95px;
+        }
+
+        /* Features */
+        .features {
+            background: white;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 25px;
+        }
+
+        .feature-card {
+            padding: 30px 24px;
+            border-radius: 14px;
+            background: #f7f7ff;
+            border: 1px solid #e8e8ff;
+            transition: 0.3s;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 12px 28px #24245b15;
+        }
+
+        .feature-icon {
+            font-size: 38px;
+            margin-bottom: 12px;
+        }
+
+        .feature-card h3 {
+            margin-bottom: 10px;
+            color: #282753;
+        }
+
+        .feature-card p {
+            color: #666b80;
+        }
+
+        /* Programming Languages */
+        .language-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 20px;
+        }
+
+        .language-card {
+            background: white;
+            text-align: center;
+            padding: 25px 15px;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px #2222440b;
+            transition: 0.3s;
+        }
+
+        .language-card:hover {
+            transform: scale(1.04);
+        }
+
+        .language-card h3 {
+            color: #6259f5;
+            font-size: 22px;
+            margin-bottom: 8px;
+        }
+
+        .language-card p {
+            color: #6b6f81;
+            font-size: 14px;
+        }
+
+        /* Statistics */
+        .stats {
+            background: #171b3c;
+            color: white;
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            text-align: center;
+            gap: 25px;
+        }
+
+        .stat h2 {
+            font-size: 35px;
+            color: #918aff;
+        }
+
+        .stat p {
+            color: #d1d4e8;
+        }
+
+        /* CTA */
+        .cta {
+            text-align: center;
+            background: #e9e8ff;
+        }
+
+        .cta h2 {
+            font-size: 32px;
+            margin-bottom: 15px;
+            color: #171b3c;
+        }
+
+        .cta p {
+            color: #62667c;
+            margin-bottom: 25px;
+        }
+
+        /* Footer */
+        footer {
+            background: #10152f;
+            color: #d5d8ed;
+            padding: 30px 8%;
+            text-align: center;
+        }
+
+        footer strong {
+            color: #827aff;
+        }
+
+        footer a {
+            color: #d5d8ed;
+            text-decoration: none;
+            margin: 0 8px;
+        }
+
+        footer a:hover {
+            color: #918aff;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 900px) {
+            .hero {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .about-content {
+                grid-template-columns: 1fr;
+            }
+
+            .feature-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+
+            .language-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+
+            .stats {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        @media (max-width: 550px) {
+            header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            nav {
+                gap: 15px;
+            }
+
+            .hero {
+                padding-top: 55px;
+                padding-bottom: 55px;
+            }
+
+            .code-box {
+                min-width: 0;
+                width: 100%;
+                overflow-wrap: anywhere;
+            }
+
+            .feature-grid,
+            .language-grid,
+            .stats {
+                grid-template-columns: 1fr;
+            }
+
+            .section-title {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <div class="logo">CodeLearn</div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="courses.html">Courses</a>
+            <a href="about.html" class="active">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>About <span>CodeLearn</span></h1>
+
+            <p>
+                Learn to code, build your skills, and turn your ideas
+                into reality. We make computer programming simple,
+                practical, and enjoyable for everyone.
+            </p>
+
+            <a href="courses.html" class="btn">Explore Courses →</a>
+        </div>
+
+        <div class="code-box">
+            <p class="comment">// Your coding journey starts here</p>
+            <p>function learnToCode() {</p>
+            <p>&nbsp;&nbsp;const skills = "success";</p>
+            <p>&nbsp;&nbsp;return skills;</p>
+            <p>}</p>
+            <p class="comment">// Keep learning!</p>
+        </div>
+    </section>
+
+    <!-- About Us -->
+    <section>
+        <h2 class="section-title">Who We Are</h2>
+
+        <p class="section-subtitle">
+            We believe everyone should have the opportunity to learn
+            programming and create something amazing.
+        </p>
+
+        <div class="about-content">
+            <div class="about-text">
+                <h2>Making Programming Easy for Everyone</h2>
+
+                <p>
+                    CodeLearn is a computer programming learning platform
+                    designed to help students, beginners, and coding
+                    enthusiasts develop their programming skills.
+                </p>
+
+                <p>
+                    Our goal is to explain complex programming concepts
+                    through simple lessons, practical examples, coding
+                    exercises, and beginner-friendly tutorials.
+                </p>
+
+                <p>
+                    Whether you are learning your first programming
+                    language or improving your existing skills, we aim
+                    to support you throughout your coding journey.
+                </p>
+
+                <a href="courses.html" class="btn">Start Learning</a>
+            </div>
+
+            <div class="about-visual">
+                💻
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="features">
+        <h2 class="section-title">Why Choose CodeLearn?</h2>
+
+        <p class="section-subtitle">
+            Everything you need to start learning programming with
+            confidence.
+        </p>
+
+        <div class="feature-grid">
+
+            <div class="feature-card">
+                <div class="feature-icon">📚</div>
+                <h3>Easy Tutorials</h3>
+                <p>
+                    Learn programming concepts through clear explanations
+                    and step-by-step lessons.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">💻</div>
+                <h3>Practical Examples</h3>
+                <p>
+                    Understand how code works with examples and
+                    real-world programming exercises.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🚀</div>
+                <h3>Build Your Skills</h3>
+                <p>
+                    Strengthen your problem-solving abilities and
+                    gradually progress to advanced topics.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🎯</div>
+                <h3>Beginner Friendly</h3>
+                <p>
+                    Start from the basics, even if you have never
+                    written a line of code before.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🌐</div>
+                <h3>Learn Different Languages</h3>
+                <p>
+                    Explore popular programming languages and discover
+                    which technologies interest you.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🧠</div>
+                <h3>Problem Solving</h3>
+                <p>
+                    Practice logical thinking and learn how to approach
+                    programming challenges effectively.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Programming Languages -->
+    <section>
+        <h2 class="section-title">What You Can Learn</h2>
+
+        <p class="section-subtitle">
+            Explore popular languages and start building your
+            programming foundation.
+        </p>
+
+        <div class="language-grid">
+
+            <div class="language-card">
+                <h3>C</h3>
+                <p>Learn programming fundamentals and logic.</p>
+            </div>
+
+            <div class="language-card">
+                <h3>C++</h3>
+                <p>Explore object-oriented programming.</p>
+            </div>
+
+            <div class="language-card">
+                <h3>Java</h3>
+                <p>Build strong programming foundations.</p>
+            </div>
+
+            <div class="language-card">
+                <h3>Python</h3>
+                <p>Learn simple, powerful programming.</p>
+            </div>
+
+            <div class="language-card">
+                <h3>HTML</h3>
+                <p>Create the structure of web pages.</p>
+            </div>
+
+            <div class="language-card">
+                <h3>CSS</h3>
+                <p>Design attractive and responsive websites.</p>
+            </div>
+
+            <div class="language-card">
+                <h3>JavaScript</h3>
+                <p>Make websites interactive and dynamic.</p>
+            </div>
+
+            <div class="language-card">
+                <h3>SQL</h3>
+                <p>Learn to work with databases.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Statistics -->
+    <section class="stats">
+        <div class="stat">
+            <h2>8+</h2>
+            <p>Learning Topics</p>
+        </div>
+
+        <div class="stat">
+            <h2>100%</h2>
+            <p>Learning Focus</p>
+        </div>
+
+        <div class="stat">
+            <h2>24/7</h2>
+            <p>Learn at Your Pace</p>
+        </div>
+
+        <div class="stat">
+            <h2>1</h2>
+            <p>Goal: Keep Improving</p>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta">
+        <h2>Ready to Start Your Coding Journey?</h2>
+
+        <p>
+            Take the first step toward learning programming
+            and bringing your ideas to life.
+        </p>
+
+        <a href="courses.html" class="btn">Explore Courses Now →</a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>
+            © 2026 <strong>CodeLearn</strong>.
+            Learn Today, Code Tomorrow.
+        </p>
+
+        <p style="margin-top: 12px;">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="courses.html">Courses</a>
+            <a href="contact.html">Contact</a>
+        </p>
+    </footer>
+
+</body>
+</html>

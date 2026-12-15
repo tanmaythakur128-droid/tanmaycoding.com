@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tanmay| Learn Computer Science</title> <style>
+/* Base Reset */
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body {
+background-color:aqua;
+color: #333;
+line-height: 1.6;
+ }
+ /* Navigation Bar */
+header {
+background-color: #1e293b;
+padding: 1rem 5%;
+display: flex;
+ justify-content: space-between;
+ align-items: center;
+ position: sticky;
+ top: 0;
+ z-index: 1000;
+ }
+.logo {
+color: #38bdf8;
+ font-size: 1.5rem;
+ font-weight: bold;
+text-decoration: none;
+  }nav a {
+ color: #cbd5e1;
+ text-decoration: none;
+ margin-left: 2rem;
+ font-weight: 500;
+transition: color 0.3s;
+        }
+
+ nav a:hover {
+ color: #38bdf8;
+        }
+/* Hero Section */
+.hero {
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+  color: white;
+    padding: 5rem 5%;
+    text-align: center;
+        }
+
+ .hero h1 {
+     font-size: 3rem;
+      margin-bottom: 1rem;
+        }
+
+   .hero p {
+    font-size: 1.2rem;
+  color: #94a3b8;
+  margin-bottom: 2rem;
+   max-width: 600px;
+   margin-left: auto;
+   margin-right: auto;
+    }
+
+        .btn {
+            display: inline-block;
+            background-color: #38bdf8;
+            color: #1e293b;
+            padding: 0.75rem 2rem;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #0ea5e9;
+        }
+
+        /* Features Section */
+        .section-title {
+     text-align: center;
+    margin: 4rem 0 2rem;
+   font-size: 2rem;
+   color: #0f172a;
+        }
+
+        .courses-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+      padding: 0 5% 4rem;
+     }
+
+   .course-card {
+    background: white;
+   padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);
+    text-align: left;
+   border-top: 4px solid #38bdf8;
+        }
+
+     .course-card h3 {
+     margin-bottom: 0.5rem;
+     color: #1e293b;
+     }
+
+   .course-card p {
+   color: #64748b;
+    font-size: 0.95rem;
+   margin-bottom: 1.5rem;
+  }
+
+ .course-link {
+  color: #38bdf8;
+  text-decoration: none;
+ font-weight: bold; }
+
+ /* Footer */
+  footer {
+  background-color: #0f172a;
+ color: #94a3b8;
+text-align: center;
+ padding: 2rem;
+ margin-top: 2rem;
+font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+ <!-- Header / Navbar Section -->
+<header>
+        <a href="#" class="logo"><marquee>💻 Tanmay Coding Academy</a></marquee>
+ <nav>
+ <a href="#">Home</a>          <a href="#courses">Courses</a>
+  <a href="#">Tutorials</a>
+  <a href="file:///C:/Users/Tanmay%20thakur/Downloads/contact%20tanmay.html">Contact</a>
+  </nav>
+  </header>
+
+  <!-- Hero / Showcase Section -->
+ <section class="hero">
+ <h1 style="color:black; background-color:aqua;">Master the World of Computing</h1>
+  <p style="color:silver;">Learn programming, web development, data structures, and computer science basics through interactive, beginner-friendly tutorials.</p>
+<a href="#courses" class="btn">Explore Courses</a>
+ </section>
+
+
+
+
+<!-- Main Content / Courses Section -->
+<main id="courses">
+        <h2 class="section-title"> 🔎 Our Popular Track Categories  🔍 </h2>
+        
+<div class="courses-container">
+ <!-- Card 1 -->
+ <div class="course-card">
+ <h3>HTML</h3>
+  <p>Learn HTML5, CSS3, JavaScript, and modern front-end frameworks to build beautiful websites from scratch.</p>
+ <a href="file:///C:/Users/Tanmay%20thakur/Desktop/htmllearning.html" class="course-link">Start Learning &rarr;</a>
+ </div>
+
+<!-- Card 2 -->
+   <div class="course-card">
+  <h3>Python Programming</h3>
+  <p>Master the basics of Python syntax, object-oriented concepts, and its application in data analysis.</p>
+<a href="file:///C:/Users/Tanmay%20thakur/Downloads/tanmaypython.html" class="course-link">Start Learning &rarr;</a>
+</div>
+<!-- Card 3 -->
+<div class="course-card"> <h3>Computer Fundamentals</h3>
+  <p>Perfect for absolute beginners. Understand operating systems, networking basics, and computer hardware.</p>
+ <a href="file:///C:/Users/Tanmay%20thakur/Desktop/fundamentals.html" class="course-link">Start Learning &rarr;</a>
+ </div>
+ </div>
+ </main>
+ <!-- Footer Section -->
+<footer>
+ <p>&copy; Tanmay CodeAcademy.  Built for learners worldwide.</p>
+ </footer>
+
+</body>
+</html>

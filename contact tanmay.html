@@ -1,0 +1,359 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | CodeLearn</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #0b1120;
+            color: #ffffff;
+        }
+
+        /* Navigation Bar */
+        header {
+            background: #111a2e;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .logo {
+            font-size: 26px;
+            font-weight: bold;
+            color: #38bdf8;
+        }
+
+        nav a {
+            color: #e2e8f0;
+            text-decoration: none;
+            margin-left: 22px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        /* Contact Hero Section */
+        .hero {
+            text-align: center;
+            padding: 65px 20px 35px;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .hero h1 span {
+            color: #38bdf8;
+        }
+
+        .hero p {
+            color: #aab8ce;
+            font-size: 17px;
+            line-height: 1.7;
+        }
+
+        /* Contact Section */
+        .contact-container {
+            max-width: 1100px;
+            margin: 20px auto 70px;
+            padding: 20px;
+            display: grid;
+            grid-template-columns: 1fr 1.3fr;
+            gap: 30px;
+        }
+
+        .contact-info,
+        .contact-form {
+            background: #111a2e;
+            padding: 35px;
+            border: 1px solid #26344d;
+            border-radius: 15px;
+        }
+
+        .contact-info h2,
+        .contact-form h2 {
+            color: #38bdf8;
+            margin-bottom: 20px;
+        }
+
+        .contact-info p {
+            color: #b8c4d9;
+            line-height: 1.7;
+            margin-bottom: 25px;
+        }
+
+        .info-item {
+            display: flex;
+            gap: 15px;
+            margin: 25px 0;
+            align-items: flex-start;
+        }
+
+        .info-icon {
+            font-size: 25px;
+        }
+
+        .info-item h3 {
+            font-size: 16px;
+            margin-bottom: 7px;
+        }
+
+        .info-item p {
+            margin: 0;
+            font-size: 14px;
+        }
+
+        /* Contact Form */
+        .form-group {
+            margin-bottom: 18px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            color: #e2e8f0;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 13px;
+            border: 1px solid #34445f;
+            border-radius: 7px;
+            background: #0b1120;
+            color: #ffffff;
+            font-size: 15px;
+            outline: none;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            border-color: #38bdf8;
+        }
+
+        .form-group textarea {
+            height: 130px;
+            resize: vertical;
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 14px;
+            border: none;
+            border-radius: 7px;
+            background: #0284c7;
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .submit-btn:hover {
+            background: #38bdf8;
+            color: #0b1120;
+        }
+
+        /* Footer */
+        footer {
+            background: #111a2e;
+            text-align: center;
+            padding: 25px 15px;
+            color: #94a3b8;
+            border-top: 1px solid #26344d;
+        }
+
+        footer span {
+            color: #38bdf8;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            header {
+                justify-content: center;
+                text-align: center;
+            }
+
+            nav a {
+                margin: 8px;
+                display: inline-block;
+            }
+
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            .contact-container {
+                grid-template-columns: 1fr;
+                margin-top: 0;
+            }
+
+            .contact-info,
+            .contact-form {
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <div class="logo">&lt;CodeLearn /&gt;</div>
+
+        <nav>
+            <a href="file:///C:/Users/Tanmay%20thakur/Downloads/COMPUTER%20HOMEPAGE%20TANMAY.html">Home</a>
+            <a href="courses.html">Courses</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Get in <span>Touch</span></h1>
+        <p>
+            Have questions about programming or our courses?<br>
+            Contact our team and start your coding journey today.
+        </p>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-container">
+
+        <!-- Contact Information -->
+        <div class="contact-info">
+            <h2>Contact Information</h2>
+
+            <p>
+                We are here to help you learn, grow, and become a
+                successful programmer. Send us your questions!
+            </p>
+
+            <div class="info-item">
+                <div class="info-icon">📍</div>
+                <div>
+                    <h3>Our Location</h3>
+                    <p>CodeLearn Academy<br>India</p>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <div class="info-icon">📧</div>
+                <div>
+                    <h3>Email Address</h3>
+                    <p>tanmaythakur128@gmail.com</p>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <div class="info-icon">📞</div>
+                <div>
+                    <h3>Phone Number</h3>
+                    <p>+91 88948 19472</p>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <div class="info-icon">💻</div>
+                <div>
+                    <h3>Learning Support</h3>
+                    <p>Programming help, course guidance, and technical support.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form">
+
+            <h2>Send Us a Message</h2>
+
+            <form id="contactForm">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name"
+                           placeholder="Enter your full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email"
+                           placeholder="Enter your email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="course">Interested Course</label>
+                    <select id="course" required>
+                        <option value="">Select a course</option>
+                        <option value="C Programming">C Programming</option>
+                        <option value="C++ Programming">C++ Programming</option>
+                        <option value="Java">Java</option>
+                        <option value="Python">Python</option>
+                        <option value="Web Development">Web Development</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Your Message</label>
+                    <textarea id="message"
+                              placeholder="Write your message here..."
+                              required></textarea>
+                </div>
+
+
+
+                <button type="submit" class="submit-btn">
+                    Send Message →
+                </button>
+
+                <p id="response" style="margin-top:15px;color:#38bdf8;"
+                   aria-live="polite"></p>
+            </form>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>
+            © 2026 <span>CodeLearn</span> |
+            Learn to Code. Build Your Future.
+        </p>
+    </footer>
+
+    <script>
+        document.getElementById("contactForm").addEventListener(
+            "submit", function(event) {
+                event.preventDefault();
+
+                document.getElementById("response").textContent =
+                    "Thanks for contacting us! The demo form was submitted.";
+
+                this.reset();
+            }
+        );
+    </script>
+
+</body>
+</html>
+```
